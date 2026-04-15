@@ -1,0 +1,128 @@
+{
+  "project_context": {
+    "domain": "Finance / Web3 Cryptocurrency Trading App",
+    "theme": "Dual Theme (Light & Dark)",
+    "archetype": "Archetype 4 (Swiss & High-Contrast) tailored for Modern Finance",
+    "file_extension": "Use .js/.jsx files (Not TypeScript)"
+  },
+  "design_principles": [
+    "Fusion over Imitation: Combine stark Swiss layout rules with tactile mobile-app navigation patterns.",
+    "Content is King: Tabular market data must be hyper-legible with monospaced numbers.",
+    "Negative Space: Use generous padding inside the rounded cards to prevent claustrophobia.",
+    "Contrast: Sharp pure blue accents against pristine white (light mode) or abyss blue-black (dark mode)."
+  ],
+  "color_palette": {
+    "primary": {
+      "light": "#2563EB",
+      "dark": "#3B82F6",
+      "description": "Vibrant Web3 Blue for CTAs and Active States"
+    },
+    "background": {
+      "light": "#FFFFFF",
+      "dark": "#0B0F19",
+      "description": "Clean white for light mode, deep blue-tinted void for dark mode"
+    },
+    "surface": {
+      "light": "#F8FAFC",
+      "dark": "#1E293B",
+      "description": "Subtle contrast for card elements to pop against the background"
+    },
+    "semantic": {
+      "gain": "#34C759",
+      "drop": "#FF3B30",
+      "description": "Strict red/green for price action"
+    },
+    "text": {
+      "primary_light": "#0F172A",
+      "secondary_light": "#64748B",
+      "primary_dark": "#F8FAFC",
+      "secondary_dark": "#94A3B8"
+    }
+  },
+  "typography": {
+    "heading_font": "Chivo",
+    "body_font": "IBM Plex Sans",
+    "mono_font": "JetBrains Mono",
+    "rules": [
+      "Use IBM Plex Sans for general body text.",
+      "Use Chivo for Section Headers and bold titles.",
+      "CRITICAL: Use JetBrains Mono for ALL price tickers and percentage changes to ensure tabular alignment.",
+      "H1 (Page Title): text-3xl font-black tracking-tight",
+      "H2 (Section Header): text-xl font-bold tracking-tight",
+      "Body: text-sm or text-base",
+      "Micro-labels: text-xs uppercase tracking-[0.1em]"
+    ]
+  },
+  "layout_and_spacing": {
+    "global": "Mobile-first responsive container. Max width constraints for desktop view to maintain mobile-app proportions.",
+    "spacing_scale": "Tailwind standard (p-2, p-4, p-6). Emphasize p-6 inside cards for 'generous spacing' rule.",
+    "card_style": "rounded-2xl border border-slate-200 dark:border-slate-800 shadow-sm dark:shadow-none bg-[#F8FAFC] dark:bg-[#1E293B] overflow-hidden",
+    "grid_systems": {
+      "banners": "grid grid-cols-1 md:grid-cols-2 gap-4",
+      "quick_actions": "grid grid-cols-5 gap-y-6 gap-x-2 text-center",
+      "market_prices": "grid grid-cols-1 md:grid-cols-2 gap-4"
+    }
+  },
+  "components": {
+    "top_navigation": {
+      "style": "Sticky top, z-50, backdrop-blur-xl bg-white/80 dark:bg-[#0B0F19]/80 border-b border-slate-200/50 dark:border-slate-800/50",
+      "layout": "Flex container, user avatar left, search bar expanding center, theme toggle, globe and bell right."
+    },
+    "banners": {
+      "style": "Relative containers with max-h-[160px] md:max-h-[200px] overflow-hidden rounded-2xl",
+      "overlay": "bg-gradient-to-r from-black/80 to-transparent absolute inset-0 z-10",
+      "text": "Absolute positioned z-20, bottom-left p-4 md:p-6, white text, drop-shadow-md for legibility."
+    },
+    "quick_action_grid": {
+      "style": "Icon buttons. Use 48x48px circular containers with bg-blue-50 dark:bg-blue-900/30 text-blue-600 dark:text-blue-400 for icons.",
+      "text": "text-[10px] md:text-xs mt-2 font-medium"
+    },
+    "market_tabs": {
+      "style": "Use Shadcn Tabs. Remove standard background, use a clean border-b design. Active tab gets a thick blue bottom border.",
+      "sub_tabs": "Pill-shaped (rounded-full) buttons, text-xs px-4 py-1. Active: bg-slate-200 dark:bg-slate-700."
+    },
+    "price_cards": {
+      "style": "Flex row, Coin icon + Name + Ticker left, Mini-chart center (optional), Price and % change right.",
+      "text_alignment": "Right-align the prices and percentages."
+    },
+    "bottom_navigation": {
+      "style": "Fixed bottom, z-50, pb-safe pt-2 bg-white dark:bg-[#0B0F19] border-t border-slate-200 dark:border-slate-800",
+      "layout": "Flex justify-around text-xs text-slate-500. Active item text-blue-600 dark:text-blue-400."
+    }
+  },
+  "media": {
+    "image_urls": [
+      {
+        "category": "user_avatar",
+        "url": "https://images.unsplash.com/photo-1680104073282-8462cdf70b6a?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjAzMjd8MHwxfHNlYXJjaHwxfHxwcm9mZXNzaW9uYWwlMjBwb3J0cmFpdCUyMGZhY2V8ZW58MHx8fHwxNzc2MTQwODY5fDA&ixlib=rb-4.1.0&q=85",
+        "description": "Professional user avatar profile picture"
+      },
+      {
+        "category": "banner_mobile_promo",
+        "url": "https://images.unsplash.com/photo-1644952354935-0bc0d25a9996?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1NzR8MHwxfHNlYXJjaHwyfHxjcnlwdG9jdXJyZW5jeSUyMHNtYXJ0cGhvbmUlMjB0cmFkaW5nfGVufDB8fHx8MTc3NjE0MDg3OHww&ixlib=rb-4.1.0&q=85",
+        "description": "Coins flying out of a cell phone, representing mobile trading promotion."
+      },
+      {
+        "category": "banner_blockchain_future",
+        "url": "https://images.unsplash.com/photo-1775342989484-32de64ef79c9?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDk1Nzd8MHwxfHNlYXJjaHwxfHxhYnN0cmFjdCUyMGJsb2NrY2hhaW4lMjBuZXR3b3JrJTIwYmx1ZXxlbnwwfHx8fDE3NzYxNDA4Nzh8MA&ixlib=rb-4.1.0&q=85",
+        "description": "Abstract sphere of small blue cubes, representing a decentralized blockchain future."
+      }
+    ],
+    "icons_library": "@phosphor-icons/react"
+  },
+  "interactions_and_motion": {
+    "hover_states": "All buttons must use transform scale (active:scale-95 transition-transform). Hover states must increase background contrast slightly.",
+    "theme_toggle": "Smooth color transition on background."
+  },
+  "instructions_to_main_agent": [
+    "Strictly follow the color palette to achieve the Light/Blue and Dark/Blue aesthetic requested. Avoid generic tech teal/purple.",
+    "Use Phosphor icons. Install command: yarn add @phosphor-icons/react",
+    "For Price Grids, format numbers exactly using JetBrains Mono. Do not invent arbitrary layout; use precise Flex or Grid to ensure prices align.",
+    "Add 'data-testid' attributes to all interactive elements (tabs, buttons, nav items, theme toggle).",
+    "Implement the theme toggle button in the Top Nav Bar.",
+    "Make sure the bottom nav acts as a fixed app-like dock at the bottom of the screen.",
+    "Banners must have a gradient overlay so the text remains readable. Use absolute positioning for text inside banners.",
+    "Use standard HTML/Tailwind alongside Shadcn components. Avoid pure HTML components for advanced interactive features.",
+    "DO NOT use TypeScript (.tsx), implement in React JS (.js/.jsx) as per environment rules."
+  ]
+}
